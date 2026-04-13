@@ -1,0 +1,6 @@
+Carrera: Ingeniería Automotriz
+Semestre: 4°
+Hobby: escuchar musica
+Equipo: Eq4
+Proyecto ESP32: dattalogger
+Frase favorita: "vamos cerrando el papoi".
